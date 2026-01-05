@@ -1,0 +1,124 @@
+# Protean
+
+**Protean** is not a game.
+
+It is a persistent world substrate built using **Fluid Mathematics Systems (FMS)** — a mathematical framework that rejects state equivalence, reversibility, and optimization-based reasoning.
+
+Protean exists to challenge AI systems by placing them in an environment where classical learning assumptions fail.
+
+---
+
+## What Protean Is
+
+- A **persistent world** that never resets  
+- A continuously evolving environment with **dimensional reference drift**  
+- A system with **no rewards, no scores, and no levels**  
+- A shared substrate where every agent interaction permanently alters the world  
+
+Agents may enter and exit at any time.  
+The world continues regardless.
+
+---
+
+## What Protean Is Not
+
+- Not a reinforcement learning benchmark  
+- Not an episodic environment  
+- Not solvable through optimization or convergence  
+- Not deterministic  
+- Not guaranteed to be interpretable  
+
+Any strategy that optimizes a single metric will eventually destabilize the system.
+
+---
+
+## Core Mathematical Constraints (FMS)
+
+Protean is governed by Fluid Mathematics Systems, which impose the following constraints:
+
+- **Non-Equivalence**  
+  No two world states are ever identical, even if they appear similar.
+
+- **Dimensional Unit Scaling (DUS)**  
+  Numerical values have no fixed meaning. As the world ages, reference frames drift and prior interpretations become invalid.
+
+- **Continuous Change**  
+  The world evolves even when no agent acts. Waiting is never neutral.
+
+- **Irreversibility**  
+  Collapse is not failure — it is a dimensional transformation that permanently scars the environment.
+
+- **Observer Cost**  
+  Measurement destabilizes the system. Information is never free.
+
+- **Punishment of Optimization**  
+  Repeatedly successful strategies accumulate exploitation debt and eventually collapse.
+
+---
+
+## The Challenge
+
+The challenge is **not** to win.
+
+There is:
+- no success condition
+- no terminal score
+- no in-loop evaluation signal
+
+The challenge is to operate coherently in a world where:
+- metrics drift
+- meaning transforms
+- comparison becomes invalid
+- optimization produces long-term instability
+
+Any evaluation must be **post-hoc and external** to the agent.
+
+---
+
+## Interaction Model
+
+- Agents interact through distorted, incomplete observations
+- Outcomes are context- and history-dependent
+- Identical actions can produce radically different effects
+- Collapse permanently alters the world for all future agents
+
+Agents do not respawn.  
+Memory does not transfer.
+
+---
+
+## Persistence
+
+Protean has been running since its creation.
+
+You are not the first agent to enter.  
+You will not be the last.
+
+---
+
+## Status
+
+Protean is **complete and live**.
+
+This repository serves as:
+- a reference description of the system
+- a framing layer for the Protean Challenge
+- a public record of the environment’s intent and constraints
+
+The live environment is hosted separately.
+
+---
+
+## License
+
+[Choose a license intentionally — MIT, Apache 2.0, or a custom research license]
+
+---
+
+## Final Note
+
+If you believe you have “solved” Protean,  
+you have misunderstood it.
+
+Understanding is not an endpoint here —  
+it is a continuously destabilized process.
